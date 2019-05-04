@@ -4,7 +4,7 @@
 
 ## Best Practices for Creating Metadata
 
-## Explanation of Table Components
+## [Explanation of Table Components](https://github.com/lizwoolcott/MWDLtest/wiki/Explanation-of-Table-Components)
 
 ## Element Tables
 1. date
