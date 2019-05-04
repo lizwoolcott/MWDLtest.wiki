@@ -1,4 +1,6 @@
-# [Metadata Application Profile v. 3](https://github.com/lizwoolcott/MWDLtest/wiki/MWDL-Metadata-Application-Profile)
+# [Metadata Application Profile v. 3](https://github.com/lizwoolcott/MWDLtest/wiki/Home)
+
+## [Acknowledgements, Versioning, and Licensing](https://github.com/lizwoolcott/MWDLtest/wiki/MWDL-Metadata-Application-Profile)
 
 ## [Best Practices for Creating Metadata](https://github.com/lizwoolcott/MWDLtest/wiki/Best-Practices-for-Creating-Metadata)
 
