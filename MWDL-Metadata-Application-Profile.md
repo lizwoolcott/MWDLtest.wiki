@@ -1,4 +1,5 @@
-# Mountain West Digital Library Metadata (MWDL) Application Profile
+![MWDL logo](https://mwdl.org/images/mainLogo.png)
+# Metadata Application Profile
 ## Version 3 (2019)
 
 The Mountain West Digital Library (MWDL) provides a portal (http://mwdl.org) to digital resources in universities, 
