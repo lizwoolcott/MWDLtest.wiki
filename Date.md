@@ -1,4 +1,3 @@
-# Date 
 |Element Name|date|
 |:-----------|:---|
 |Label|Date|
