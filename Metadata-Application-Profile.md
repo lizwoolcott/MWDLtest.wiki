@@ -1,15 +1,10 @@
-
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fesh-genealogy.com%2Fwp-content%2Fuploads%2F2018%2F11%2FMWDL.png&imgrefurl=https%3A%2F%2Fesh-genealogy.com%2Fblog%2Fexploring-the-mountain-west-digital-library%2F&docid=eXkKAA8sh-76uM&tbnid=N0QEL5QDMCaWTM%3A&vet=10ahUKEwieyZ65xIDiAhXVoFsKHTLTATQQMwhPKA8wDw..i&w=1024&h=493&itg=1&bih=969&biw=1920&q=mountain%20west%20digital%20library&ved=0ahUKEwieyZ65xIDiAhXVoFsKHTLTATQQMwhPKA8wDw&iact=mrc&uact=8)
 # Mountain West Digital Library Metadata (MWDL) Application Profile
 ## Version 3 (2019)
 
-
-
-## 1. Introduction and acknowledgements
 The Mountain West Digital Library (MWDL) provides a portal (http://mwdl.org) to digital resources in universities, 
 colleges, public libraries, museums, archives, historical societies, government agencies, and other entities in Utah, Nevada, and other parts of the U.S. West. MWDL collection managers and metadata creators use this application profile to guide creation of new metadata records.  
 
-### Metadata Application Profile Task Force (2019)
+## 1. Metadata Application Profile Task Force (2019)
 |Name|Institution|Email|
 |----|-----------|-----|
 |Blah|Blah Blah Blah|Blah@Blah.org|
