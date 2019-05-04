@@ -7,7 +7,7 @@ colleges, public libraries, museums, archives, historical societies, government 
 
 
 ## Table of Contents
-### 1. Acknowledgments, Versioning, and Licensing
+### 1. [Acknowledgments, Versioning, and Licensing](https://github.com/lizwoolcott/MWDLtest/wiki/Acknowledgements,-Versioning,-and-Licensing)
 ### 2. [Best Practices for Creating Metadata](https://github.com/lizwoolcott/MWDLtest/wiki/Best-Practices-for-Creating-Metadata)
 ### 3. [Explanation of Element Tables](https://github.com/lizwoolcott/MWDLtest/wiki/Explanation-of-Table-Components)
 ### 4. Element Tables
