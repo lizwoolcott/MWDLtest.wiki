@@ -7,6 +7,31 @@
 ## [Explanation of Table Components](https://github.com/lizwoolcott/MWDLtest/wiki/Explanation-of-Table-Components)
 
 ## Element Tables
-### 1. [date](https://github.com/lizwoolcott/MWDLtest/wiki/Date)
+* abstract
+* alternative
+* contributor
+* conversionSpecs
+* coverage
+* creator
+* [date](https://github.com/lizwoolcott/MWDLtest/wiki/Date)
+* description
+* extent
+* format
+* genre
+* identifier
+* isPartOf
+* language
+* publisher
+* relation
+* rights
+* source
+* spatial
+* spatial
+* subject
+* tableOfContents
+* temporal
+* title
+* transcription
+* type
 
 
