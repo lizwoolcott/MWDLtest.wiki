@@ -1,4 +1,4 @@
-# [Metadata Application Profile v. 3](https://github.com/lizwoolcott/MWDLtest/wiki/Home)
+# [Metadata Application Profile v. 3](https://github.com/lizwoolcott/MWDLtest/wiki/MWDL-Metadata-Application-Profile)
 
 ## [Acknowledgements, Versioning, and Licensing](https://github.com/lizwoolcott/MWDLtest/wiki/Acknowledgements,-Versioning,-and-Licensing)
 
