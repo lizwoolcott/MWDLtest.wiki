@@ -1,0 +1,12 @@
+# Date 
+|Element Name|date|
+|:-----------|:---|
+|Label|Date|
+|DC Definition|A point or period of time associated with an event in the lifecycle of the resource.|
+|Is Field Required?|****Required****|
+|Is Field Repeatable?|No|
+|How to Use|A resource may have several dates associated with it. The date covered by this table refers to creation of the *original* resource, that is, when the resource was first created, before undergoing any conversion.<br><br> <ul><li>For resources created in a non‐digital format and converted to digital format, use the date the non‐digital resource was first created ‐‐ e.g., for print books, use the publication date of the print book.</li></ul> <ul><li>For resources that have always been in digital format and never converted, use the date the digital resource was created ‐‐ e.g., PDF document uploaded as a PDF document.</li></ul> <ul><li>For resources that were first created in one digital format, then converted to another digital format ‐‐ e.g., audio file recorded in WAV format, then converted to MP3 format ‐‐ use creation date of the first digital format ‐‐ e.g., WAV.</li></ul> <br>Additional types of dates (see refinements) are allowed, though only one date (i.e., date of the original) should be mapped to dcterms:date to prevent confusion in harvesting environments that use only simple DC. <br><br> If the date is unknown, specify an estimated date or date range. <br><br>See General **Guidelines for Digital Metadata** for more information about types of dates.|
+|Refines/Refinement|Other specialized Dublin Core elements can refine ***date*** but are less frequently used. Optionally, these fields may be used in addition to the required ***date*** field described above. These include:<br><br> <ul><li>***available*** (date, often a range, that the resource became or will become available)</li></ul> <ul><li>***dateAccepted*** (date a thesis or article was accepted for publication)</li></ul> <ul><li>***dateCopyrighted*** (date of copyright</li></ul> <ul><li>***dateSubmitted*** (date of submission)</li></ul> <ul><li>***modified*** (date when the resource was changed)</li></ul> <br>Consult [http://dublincore.org/documents/dcmi‐terms/](http://dublincore.org/documents/dcmi‐terms/) for definitions.| 
+|Schemes|W3C Date Time Format profile of ISO 8601 ([W3CDTP](https://www.w3.org/TR/NOTE-datetime))|
+|DC Mapping|**dcterms:date**|
+|MARC Mapping|260 ## subfield c (Date of publication, distribution, etc.)|
