@@ -1,8 +1,10 @@
 # Metadata Application Profile v. 3
 
-## Acknowledgements and Versioning
+## [Acknowledgments, Versioning, and Namespaces](https://github.com/lizwoolcott/MWDLtest/wiki/MWDL-Metadata-Application-Profile)
 
-## Introduction and Explanation of Table Components
+## Best Practices for Creating Metadata
+
+## Explanation of Table Components
 
 ## Element Tables
 1. date
